@@ -1,0 +1,30 @@
+{
+  "project_info": {
+    "project_number": "914577817699",
+    "firebase_url": "https://smart-utility-app-4bfe7-default-rtdb.firebaseio.com",
+    "project_id": "smart-utility-app-4bfe7",
+    "storage_bucket": "smart-utility-app-4bfe7.firebasestorage.app"
+  },
+  "client": [
+    {
+      "client_info": {
+        "mobilesdk_app_id": "1:914577817699:android:3a9a288c88c2c123c9f856",
+        "android_client_info": {
+          "package_name": "com.smart_utility_app"
+        }
+      },
+      "oauth_client": [],
+      "api_key": [
+        {
+          "current_key": "AIzaSyAFVKlQDeQa5D5roeFXByUpPyH7d3gy9Ck"
+        }
+      ],
+      "services": {
+        "appinvite_service": {
+          "other_platform_oauth_client": []
+        }
+      }
+    }
+  ],
+  "configuration_version": "1"
+}
